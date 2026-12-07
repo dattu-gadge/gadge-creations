@@ -38,7 +38,7 @@ footer{border-top:1px solid var(--line);padding:30px 0;color:#8791a2}.foot{displ
 <body>
 <nav class="nav"><div class="wrap navin">
 <a class="brand" href="#home"><span class="mark">GC</span><span>GADGE <span>CREATIONS</span></span></a>
-<div class="links"><a href="#services">Services</a><a href="#work">Work</a><a href="#process">Process</a><a href="#products">Products</a><a href="#contact">Contact</a></div>
+<div class="links"><a href="#services">Services</a><a href="#work">Work</a><a href="#pricing">Pricing</a><a href="#process">Process</a><a href="#products">Products</a><a href="#contact">Contact</a></div>
 <a class="navcta" href="https://wa.me/918767726496?text=Hello%20Gadge%20Creations%2C%20I%20want%20to%20discuss%20a%20project.">Start a Project ↗</a>
 </div></nav>
 
@@ -84,6 +84,13 @@ footer{border-top:1px solid var(--line);padding:30px 0;color:#8791a2}.foot{displ
 </article>
 </div></div></section>
 
+<section class="dark" id="pricing"><div class="wrap"><div class="heading"><div class="eyebrow">Transparent starting packages</div><h2>Choose a starting point. Build what you need.</h2><p>These are starting packages. Final scope, timeline and price are confirmed after a project discussion.</p></div>
+<div class="products">
+<div class="product"><div class="eyebrow">STARTER</div><h3>Launch</h3><div class="price">₹9,999 <small style="font-size:.8rem;color:#a5adbd"> onwards</small></div><p>For individuals and small businesses getting online.</p><ul><li>Responsive business website</li><li>Essential pages and contact CTA</li><li>Basic on-page SEO setup</li><li>Launch support</li></ul><a class="btn secondary" href="https://wa.me/918767726496?text=I%27m%20interested%20in%20the%20Launch%20package%20starting%20at%20Rs%209999.">Enquire about Launch →</a></div>
+<div class="product" style="border-color:rgba(233,185,73,.45)"><div class="eyebrow">GROWTH</div><h3>Grow</h3><div class="price">₹19,999 <small style="font-size:.8rem;color:#a5adbd"> onwards</small></div><p>For businesses ready for a stronger digital presence.</p><ul><li>Everything in Launch</li><li>Advanced pages and lead form</li><li>Analytics and SEO foundations</li><li>Additional integrations</li></ul><a class="btn primary" href="https://wa.me/918767726496?text=I%27m%20interested%20in%20the%20Grow%20package%20starting%20at%20Rs%2019999.">Enquire about Grow →</a></div>
+<div class="product"><div class="eyebrow">CUSTOM</div><h3>Scale</h3><div class="price">₹39,999 <small style="font-size:.8rem;color:#a5adbd"> onwards</small></div><p>For custom platforms and more advanced requirements.</p><ul><li>Custom design and development</li><li>Advanced workflows or integrations</li><li>Product / business functionality</li><li>Deployment guidance</li></ul><a class="btn secondary" href="https://wa.me/918767726496?text=I%27m%20interested%20in%20the%20Scale%20package%20starting%20at%20Rs%2039999.">Discuss a custom project →</a></div>
+</div><p style="color:var(--muted);font-size:.85rem;margin-top:18px">Taxes, hosting, domains, third-party subscriptions and ongoing maintenance are quoted separately where applicable.</p></div></section>
+
 <section id="process"><div class="wrap"><div class="heading"><div class="eyebrow">Our process</div><h2>Simple, focused, transparent.</h2><p>Clear steps keep the project moving from first conversation to launch.</p></div>
 <div class="process">
 <div class="step"><div class="num">01</div><h3>Discover</h3><p>Understand your goals, audience, offer and project requirements.</p></div>
@@ -100,11 +107,37 @@ footer{border-top:1px solid var(--line);padding:30px 0;color:#8791a2}.foot{displ
 
 <section class="cta" id="contact"><div class="wrap"><div class="cta-box">
 <div class="eyebrow">Have a project?</div><h2>Let's turn your idea into a digital experience.</h2><p>Tell us what you're building, what you need, and where you want to go next.</p>
-<a class="btn primary" href="https://wa.me/918767726496?text=Hello%20Gadge%20Creations%2C%20I%20want%20a%20free%20consultation.">WhatsApp 8767726496 →</a>
+<form id="leadForm" class="lead-form">
+<div class="form-grid"><input name="name" placeholder="Your name" required maxlength="80"><input name="email" type="email" placeholder="Email address" maxlength="120"><input name="business" placeholder="Business / brand name" maxlength="100"><select name="service" required><option value="">Choose a service</option><option>Website development</option><option>E-commerce website</option><option>AI chatbot / automation</option><option>Mobile app</option><option>Branding & design</option><option>Digital marketing</option><option>Other / custom project</option></select></div>
+<textarea name="message" placeholder="Briefly describe what you need" rows="4" maxlength="1000"></textarea>
+<button class="btn primary" type="submit">Send project enquiry on WhatsApp →</button><p class="form-note">Your message opens in WhatsApp for you to review and send. It is not sent automatically.</p>
+</form>
 <div class="contactline">Based in <b>Bidar, Karnataka</b> • Working with digital projects</div>
 </div></div></section>
 </main>
 
 <footer><div class="wrap foot"><span>© 2026 <strong>Gadge Creations</strong></span><span>Ideas • Design • Technology • Growth</span><span>WhatsApp: <strong>8767726496</strong></span></div></footer>
+
+<div class="chat-launcher"><button id="chatToggle" aria-label="Open Gadge Creations assistant">✦</button></div>
+<aside class="chat-panel" id="chatPanel" aria-label="Gadge Creations quick assistant" hidden>
+<div class="chat-head"><div><strong>Gadge Assistant</strong><small>Quick answers • WhatsApp handoff</small></div><button id="chatClose" aria-label="Close assistant">×</button></div>
+<div class="chat-messages" id="chatMessages"><div class="bot-msg">Hi! 👋 Welcome to Gadge Creations. I can help you explore services, starting prices or contact our team.</div></div>
+<div class="chat-quick"><button data-question="services">Services</button><button data-question="pricing">Pricing</button><button data-question="timeline">Timeline</button><button data-question="contact">Talk to team</button></div>
+<form id="chatForm" class="chat-input"><input id="chatText" placeholder="Type your question…" maxlength="300" aria-label="Your question"><button type="submit" aria-label="Send message">➤</button></form>
+</aside>
+<style>
+.lead-form{max-width:760px;margin:30px auto 0;text-align:left}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.lead-form input,.lead-form select,.lead-form textarea,.chat-input input{width:100%;padding:14px 15px;border:1px solid var(--line);border-radius:12px;background:#090d17;color:var(--text);font:inherit;outline:none}.lead-form textarea{margin:12px 0;resize:vertical}.lead-form input:focus,.lead-form select:focus,.lead-form textarea:focus{border-color:var(--gold)}.lead-form button{border:0;cursor:pointer}.form-note{font-size:.78rem;color:var(--muted);margin:10px 0}.chat-launcher{position:fixed;right:22px;bottom:22px;z-index:100}.chat-launcher button{width:60px;height:60px;border:0;border-radius:50%;background:linear-gradient(135deg,var(--gold2),var(--gold));color:#15130d;font-size:26px;box-shadow:0 10px 35px #0008;cursor:pointer}.chat-panel{position:fixed;right:22px;bottom:94px;width:min(370px,calc(100vw - 28px));height:480px;max-height:70vh;background:#0b101c;border:1px solid var(--line);border-radius:20px;z-index:100;box-shadow:0 20px 70px #000b;overflow:hidden;display:flex;flex-direction:column}.chat-panel[hidden]{display:none}.chat-head{padding:17px 18px;display:flex;justify-content:space-between;align-items:center;background:#111827;border-bottom:1px solid var(--line)}.chat-head small{display:block;color:var(--muted);font-size:.75rem}.chat-head button{border:0;background:none;color:white;font-size:25px;cursor:pointer}.chat-messages{padding:16px;flex:1;overflow:auto;display:flex;flex-direction:column;gap:10px}.bot-msg,.user-msg{padding:11px 13px;border-radius:14px;max-width:88%;font-size:.88rem;line-height:1.5}.bot-msg{background:#172033;color:#e7ebf3;align-self:flex-start}.user-msg{background:#b88d2e;color:#101010;align-self:flex-end}.chat-quick{padding:0 12px 10px;display:flex;gap:7px;flex-wrap:wrap}.chat-quick button{background:#151d2d;color:#e9d7a5;border:1px solid var(--line);padding:7px 10px;border-radius:30px;cursor:pointer;font-size:.75rem}.chat-input{display:flex;gap:8px;padding:12px;border-top:1px solid var(--line)}.chat-input input{padding:11px}.chat-input button{width:44px;border:0;border-radius:10px;background:var(--gold);font-size:18px;cursor:pointer}.lead-form select option{background:#0b101c;color:white}
+@media(max-width:560px){.form-grid{grid-template-columns:1fr}.chat-panel{right:14px;bottom:86px}.chat-launcher{right:14px;bottom:14px}}
+</style>
+<script>
+const leadForm=document.getElementById('leadForm');
+leadForm?.addEventListener('submit',e=>{e.preventDefault();const d=new FormData(leadForm);const msg=`Hello Gadge Creations! I would like to discuss a project.\nName: ${d.get('name')}\nEmail: ${d.get('email')||'Not provided'}\nBusiness: ${d.get('business')||'Not provided'}\nService: ${d.get('service')}\nRequirements: ${d.get('message')||'Please contact me.'}`;window.open('https://wa.me/918767726496?text='+encodeURIComponent(msg),'_blank','noopener');});
+const panel=document.getElementById('chatPanel'),messages=document.getElementById('chatMessages');
+document.getElementById('chatToggle').addEventListener('click',()=>panel.hidden=!panel.hidden);document.getElementById('chatClose').addEventListener('click',()=>panel.hidden=true);
+function addMsg(text,who='bot'){const el=document.createElement('div');el.className=who==='user'?'user-msg':'bot-msg';el.textContent=text;messages.appendChild(el);messages.scrollTop=messages.scrollHeight;}
+function answer(q){const t=q.toLowerCase();if(/price|cost|package|budget/.test(t))return 'Our website packages start at ₹9,999 (Launch), ₹19,999 (Grow) and ₹39,999 (Scale). Final pricing depends on scope and requirements.';if(/service|what do|offer/.test(t))return 'We work on business websites, e-commerce, AI chatbots and automation, mobile apps, branding/design and digital marketing.';if(/time|timeline|days|duration/.test(t))return 'Timeline depends on scope, content and integrations. Share your requirements and our team can suggest a realistic delivery plan.';if(/payment|razorpay|cashfree/.test(t))return 'For project payments, please contact our team first. We will share the correct payment link or invoice after confirming the scope.';if(/contact|human|team|whatsapp|talk/.test(t))return 'You can reach our team on WhatsApp at +91 87677 26496. Tap the Talk to team button below.';return 'Thanks for your question! I can help with services, pricing, timelines or connecting you with our team. For a detailed answer, message us on WhatsApp at +91 87677 26496.';}
+function sendChat(q){if(!q.trim())return;addMsg(q,'user');addMsg(answer(q));}
+document.getElementById('chatForm').addEventListener('submit',e=>{e.preventDefault();const input=document.getElementById('chatText');sendChat(input.value);input.value='';});document.querySelectorAll('.chat-quick button').forEach(b=>b.addEventListener('click',()=>{const q=b.dataset.question;if(q==='contact'){window.open('https://wa.me/918767726496?text='+encodeURIComponent('Hello Gadge Creations, I would like to speak with your team.'),'_blank','noopener');return;}sendChat(q);}));
+</script>
 </body>
 </html>
